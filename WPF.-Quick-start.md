@@ -1,4 +1,3 @@
-## Quick start
 ### Step 1. Install package
 
 ```Install-Package ReactiveValidation.Wpf```
