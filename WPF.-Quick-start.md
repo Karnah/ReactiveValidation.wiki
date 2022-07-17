@@ -1,9 +1,9 @@
-### Step 1. Install package
+## Step 1. Install package
 
 ```Install-Package ReactiveValidation.Wpf```
 
 
-### Step 2. Inherit your validatable class from ```ValidatableObject```
+## Step 2. Inherit your validatable class from ```ValidatableObject```
 ``` c#
 using ReactiveValidation;
 
@@ -14,7 +14,7 @@ public class YourViewModel : ValidatableObject
 // TODO Link article about inheritance from interface.
 
 
-### Step 3. Specify validation rules and build validator
+## Step 3. Specify validation rules and build validator
 Create ```ValidationBuilder<>``` to begin creating validation rules. After all rules are specified, call ```Build(this)``` and set result to ```Validator``` property.
 ``` c#
 public class YourViewModel : ValidatableObject
@@ -50,7 +50,7 @@ public class YourViewModel : ValidatableObject
 // TODO link article about validators factory.
 
 
-### Step 4. Configure your ```View```
+## Step 4. Configure your ```View```
 Bind your ```View``` and ```ViewModel```:
 ``` c#
 public partial class YourView : UserControl
@@ -101,7 +101,7 @@ At ```YourView.xaml``` surraund all content with ```AdornerDecorator``` and bind
 </AdornerDecorator>
 ```
 
-### Result
+## Result
 All properties are invalid:
 
 ![image](https://user-images.githubusercontent.com/6525732/179402621-8c9211af-56d0-4257-9474-e23482bb3de8.png)
@@ -110,6 +110,6 @@ All properties are valid:
 
 ![image](https://user-images.githubusercontent.com/6525732/179402670-91711f2e-2fa5-419a-9d84-bf3ad87f7afa.png)
 
-If you use the default WPF theme, you can see that ```ErrorTemplate``` doesn't display messages. You can use another template from this library (TODO create link):
+If you use the default WPF theme, you can see that ```ErrorTemplate``` doesn't display messages. You can use another template from this library ([describing here](https://github.com/Karnah/ReactiveValidation/wiki/WPF.-Error-templates)):
 
 ![image](https://user-images.githubusercontent.com/6525732/179402893-5f1afad0-84d5-4f1f-a6d0-b3eb6ce324a8.png)
