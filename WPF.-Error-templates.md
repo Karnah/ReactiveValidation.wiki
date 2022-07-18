@@ -1,8 +1,9 @@
 ## About error templates in the library
-There are three reasons why it's better to use templates from library rather than default:
-1. You don't like default WPF error theme (because it doesn't display messages)
+You can use default theme for error templates, but there are three reasons why it's better to use templates from library:
+1. You don't like default WPF error theme (because it doesn't display messages).
 2. You want to use `Warning` level with orange brush instead of red.
-3. You need to change localization in run-time 
+3. You need to change localization in run-time .
+
 
 There are two error templates in library:
 1. Default WPF theme with supporting different brushes (if it's OK to you with 1 and 3 reasons):
@@ -95,3 +96,11 @@ You can easily override this brushes at your application:
 and result:
 
 ![image](https://user-images.githubusercontent.com/6525732/179404459-4fa87b64-4a0f-4390-9c66-84cfc0f1a908.png)
+
+
+## Create custom validation templates
+```System.Windows.Controls.ErrorsProperty``` contains list of `object`. `ReactiveValidate` puts there objects of type `ReactiveValidation.ValidationMessage`.
+* For support run-time localization - create `DataTemplte` for `ReactiveValidation.ValidationMessage` type. Put inside `TextBlock` or whatever you want and bind it to `ValidationMessage.Message` property. It's support `INotifyPropertyChanged`, so if localization changed - message will changed too.
+* Supporting `Warning`'s a bit harder. You should check all elements at ```ErrorsProperty``` if they are all `Warning` or `SimpleWarning`.
+
+You can use templates in library as sample. They are located [here](https://github.com/Karnah/ReactiveValidation/blob/master/src/ReactiveValidation.Wpf/Themes/Generic.xaml).
