@@ -11,7 +11,7 @@ public class YourViewModel : ValidatableObject
 { ... }
 ```
 
-// TODO Link article about inheritance from interface.
+You also can use your base class, but you should inherit it from ```IValidatableObject```. You can read about it [here](https://github.com/Karnah/ReactiveValidation/wiki/Inheriting-your-class-from-IValidatableObject).
 
 
 ## Step 3. Specify validation rules and build validator
@@ -47,7 +47,7 @@ public class YourViewModel : ValidatableObject
 }
 ```
 
-// TODO link article about validators factory.
+If you want to specify rules in separate class, read about [validator factory](https://github.com/Karnah/ReactiveValidation/wiki/Validator-factory).
 
 
 ## Step 4. Configure your ```View```
