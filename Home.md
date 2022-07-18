@@ -5,8 +5,8 @@ Welcome to the ReactiveValidation wiki!
 * [Error templates](https://github.com/Karnah/ReactiveValidation/wiki/WPF.-Error-templates)
 
 ### Avalonia
-* Quick start
-* Error templates
+* [Quick start](https://github.com/Karnah/ReactiveValidation/wiki/Avalonia.-Quick-start)
+* [Error templates](https://github.com/Karnah/ReactiveValidation/wiki/Avalonia.-Error-templates)
 
 ### Common
 * [Validation rules](https://github.com/Karnah/ReactiveValidation/wiki/Validation-rules)
