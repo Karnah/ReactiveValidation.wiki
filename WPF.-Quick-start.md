@@ -47,7 +47,7 @@ public class YourViewModel : ValidatableObject
 }
 ```
 
-If you want to specify rules in separate class, read about [validator factory](https://github.com/Karnah/ReactiveValidation/wiki/Validator-factory).
+If you want to specify rules in separate class, read about [separate validation classes and validator factory](https://github.com/Karnah/ReactiveValidation/wiki/Separate-validation-classes-and-validator-factory).
 
 
 ## Step 4. Configure your ```View```
@@ -113,3 +113,7 @@ All properties are valid:
 If you use the default WPF theme, you can see that ```ErrorTemplate``` doesn't display messages. You can use another template from this library ([describing here](https://github.com/Karnah/ReactiveValidation/wiki/WPF.-Error-templates)):
 
 ![image](https://user-images.githubusercontent.com/6525732/179402893-5f1afad0-84d5-4f1f-a6d0-b3eb6ce324a8.png)
+
+
+## Samples
+You also can check project with samples of using ReactiveValidation. Project located [here](https://github.com/Karnah/ReactiveValidation/tree/master/src/ReactiveValidation.Wpf.Samples).
