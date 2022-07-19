@@ -26,14 +26,14 @@ Validator = new YourViewModelValidation().Build(this);
 
 ## Register rule builder classes
 You also can register such classes in the factory and create it dynamically. Sample with Dependency Injection:
-```
+``` c#
 public YourViewModel(IValidatorFactory validatorFactory)
 {
     Validator = validatorFactory.GetValidator(this);
 }
 ```
 or with static reference:
-```
+``` c#
 public YourViewModel(IValidatorFactory validatorFactory)
 {
     ValidationOptions.ValidatorFactory.GetValidator(this);
@@ -59,7 +59,7 @@ Last two allows you to specify assembly/assemblies where you are storing classes
 
 ## Create custom validator factory
 You also can create your own validator factory. For this your class has to implement interface `ReactiveValidation.ValidatorFactory.IValidatorFactory`. For setup class use:
-```
+``` c#
 ValidationOptions
     .Setup()
     .UseCustomValidatorFactory(YourValidatorFactory);
