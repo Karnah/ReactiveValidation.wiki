@@ -36,7 +36,7 @@ or with static reference:
 ``` c#
 public YourViewModel(IValidatorFactory validatorFactory)
 {
-    ValidationOptions.ValidatorFactory.GetValidator(this);
+    Validator = ValidationOptions.ValidatorFactory.GetValidator(this);
 }
 ```
 If your use DI at your application, first way is better.
