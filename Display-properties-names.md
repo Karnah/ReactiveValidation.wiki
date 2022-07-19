@@ -7,6 +7,9 @@ You can set name of property using `ReactiveValidation.Attributes.DisplayNameAtt
 public string? PhoneNumber { get; set; }
 ```
 
+## Localization
+You can create localized names of properties use `[DisplayName(DisplayNameKey = "key")]` and `[DisplayName(DisplayNameResource = "resource", DisplayNameKey = "key")]`. More about this you can read [here](https://github.com/Karnah/ReactiveValidation/wiki/Localization).
+
 ## Using another source for display property name
 If you use your own attributes or want to have opportunity to get name from another source, you should implement `ReactiveValidation.IDisplayNameResolver` and setup it:
 ```
