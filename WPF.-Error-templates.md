@@ -100,7 +100,7 @@ and result:
 
 ## Create custom validation templates
 ```System.Windows.Controls.ErrorsProperty``` contains list of `object`. `ReactiveValidate` puts there objects of type `ReactiveValidation.ValidationMessage`.
-* For support run-time localization - create `DataTemplte` for `ReactiveValidation.ValidationMessage` type. Put inside `TextBlock` or whatever you want and bind it to `ValidationMessage.Message` property. It's support `INotifyPropertyChanged`, so if localization changed - message will changed too.
+* For support run-time localization - create `DataTemplate` for `ReactiveValidation.ValidationMessage` type. Put inside `TextBlock` or whatever you want and bind it to `ValidationMessage.Message` property. It's support `INotifyPropertyChanged`, so if localization changed - message will changed too.
 * Supporting `Warning`'s a bit harder. You should check all elements at ```ErrorsProperty``` if they are all `Warning` or `SimpleWarning`.
 
 You can use templates in library as sample. They are located [here](https://github.com/Karnah/ReactiveValidation/blob/master/src/ReactiveValidation.Wpf/Themes/Generic.xaml).
