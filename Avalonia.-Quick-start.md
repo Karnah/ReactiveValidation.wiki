@@ -43,7 +43,7 @@ public class YourViewModel : ValidatableObject
         return builder.Build(this);
     }
 
-    // Your properties here
+    // Properties with realization INotifyPropertyChanged goes here.
 }
 ```
 
