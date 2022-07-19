@@ -23,6 +23,7 @@ ValidationOptions
 ```
 
 But when you will change culture, don't forget to change `CultureInfo.CurrentUICulture`.
+Also you need special error validation templates. Read more for [WPF](https://github.com/Karnah/ReactiveValidation/wiki/WPF.-Error-templates) or [Avalonia](https://github.com/Karnah/ReactiveValidation/wiki/Avalonia.-Error-templates).
 
 ## Localization messages from .resx files
 If you use .resx files to store localization strings, you can provide it for `ReactiveValidation` messages. You can setup it like this:
