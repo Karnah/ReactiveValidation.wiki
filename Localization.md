@@ -65,7 +65,7 @@ builder.RuleFor(vm => vm.Password)
 In this case will be used default source, and at the second - source with specified name.
 
 ## Localize property name
-Some validators uses `string.Format` and paste a name of property. You can also specify localization value for them with `ReactiveValidation.Attributes.DisplayNameAttribute`. You can do it like that:
+Some validators uses `string.Format` and paste a name of property in a message. For example: `{PropertyName} should not be empty`. You can also specify localization value for them with `ReactiveValidation.Attributes.DisplayNameAttribute`. You can do it like that:
 ``` c#
 [DisplayName(DisplayNameKey = "key")]
 public string? PhoneNumber { get; set; }
@@ -74,3 +74,5 @@ public string? PhoneNumber { get; set; }
 public string? PhoneNumber { get; set; }
 ```
 In this case will be used default source, and at the second - source with specified name.
+
+Your also can override how to get display names. It described [here](https://github.com/Karnah/ReactiveValidation/wiki/Display-properties-names).
