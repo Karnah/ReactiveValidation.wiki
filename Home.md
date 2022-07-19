@@ -11,4 +11,4 @@ Welcome to the ReactiveValidation wiki!
 ### Common
 * [Validation rules](https://github.com/Karnah/ReactiveValidation/wiki/Validation-rules)
 * [Inheriting your class from IValidatableObject](https://github.com/Karnah/ReactiveValidation/wiki/Inheriting-your-class-from-IValidatableObject)
-* [Validator factory](https://github.com/Karnah/ReactiveValidation/wiki/Validator-factory)
+* [Separate validation classes and validator factory](https://github.com/Karnah/ReactiveValidation/wiki/Separate-validation-classes-and-validator-factory)
