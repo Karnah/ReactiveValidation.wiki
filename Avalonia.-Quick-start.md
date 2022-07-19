@@ -47,7 +47,7 @@ public class YourViewModel : ValidatableObject
 }
 ```
 
-If you want to specify rules in separate class, read about [validator factory](https://github.com/Karnah/ReactiveValidation/wiki/Validator-factory).
+If you want to specify rules in separate class, read about [separate validation classes and validator factory](https://github.com/Karnah/ReactiveValidation/wiki/Separate-validation-classes-and-validator-factory).
 
 
 ## Step 4. Configure your ```View```
@@ -102,3 +102,6 @@ All properties are valid:
 ![image](https://user-images.githubusercontent.com/6525732/179579851-324903f2-79bb-4311-ac10-eaca872b6fd7.png)
 
 If you want to use `Warning` messages or run-time localization, you can override default theme. You can read about it [here](https://github.com/Karnah/ReactiveValidation/wiki/Avalonia.-Error-templates).
+
+## Samples
+You also can check project with samples of using ReactiveValidation. Project located [here](https://github.com/Karnah/ReactiveValidation/tree/master/src/ReactiveValidation.Avalonia.Samples).
