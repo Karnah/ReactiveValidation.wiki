@@ -18,6 +18,7 @@ If you found mistakes or not working links, please let know in issue.
 * [Property cascade mode](https://github.com/Karnah/ReactiveValidation/wiki/Property-cascade-mode)
 * [Property value transforming](https://github.com/Karnah/ReactiveValidation/wiki/Property-value-transforming)
 * [Async validation](https://github.com/Karnah/ReactiveValidation/wiki/Async-validation)
+* [Delay before validation (property throttling)](https://github.com/Karnah/ReactiveValidation/wiki/Delay-before-validation-(property-throttling))
 * [Separate validation classes and validator factory](https://github.com/Karnah/ReactiveValidation/wiki/Separate-validation-classes-and-validator-factory)
 * [Display properties names](https://github.com/Karnah/ReactiveValidation/wiki/Display-properties-names)
 * [Localization](https://github.com/Karnah/ReactiveValidation/wiki/Localization)
