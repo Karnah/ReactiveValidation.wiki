@@ -1,3 +1,8 @@
+**IMPORTANT:**
+Only versions 2.0.4-pre and upper supports Avalonia 11 (11.0.0-rc1.1 and upper).
+Versions 2.0.3 and lower fully supports Avalonia 10.
+Avalonia 11.0.0-previewX doesn't support error templates at all.
+
 ## About error templates in the library
 You can use default theme for error templates, but there are two reasons why it's better to include theme with templates from library:
 1. You want to use `Warning` level with orange brush instead of red.
@@ -8,7 +13,7 @@ There are two themes in the library:
 
 ![image](https://user-images.githubusercontent.com/6525732/179727931-393771b6-eaef-4a11-8ea4-55be2cafff2b.png)
 
-2. `DefaultTheme` for Avalonia default theme. It's very basic, so it's just contains overriding basic styles.
+2. `SimpleTheme` for Avalonia simple theme. It's very basic, so it's just contains overriding basic styles.
 
 
 ## Using error templates from library
@@ -24,8 +29,8 @@ xmlns:rvThemes="clr-namespace:ReactiveValidation.Avalonia.Themes;assembly=Reacti
 <!-- or -->
 
 <Application.Styles>
-    <default:DefaultTheme />
-    <rvThemes:DefaultTheme />
+    <default:SimpleTheme />
+    <rvThemes:SimpleTheme />
 </Application.Styles>
 ```
 
@@ -43,8 +48,8 @@ and result
 
 ![image](https://user-images.githubusercontent.com/6525732/179731100-9064f17c-6a1a-49cd-a52d-f1cfdc5800af.png)
 
-### Default theme
-For Avalonia default theme all the same as for fluent, but brushes name are `ErrorBrush` and `WarningBrush`.
+### Simple theme
+For Avalonia simple theme all the same as for fluent, but brushes name are `ErrorBrush` and `WarningBrush`.
 
 ## Create custom validation templates
 ```Avalonia.Controls.DataValidationErrors.ErrorsProperty``` contains list of `object`. `ReactiveValidate` puts there objects of type `ReactiveValidation.ValidationMessage`.
