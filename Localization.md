@@ -1,12 +1,13 @@
 ReactiveValidation supports localization of messages using `ReactiveValidation.LanguageManager`.
 
 ## Default supported languages
-Now there are three supported languages for default validators:
+Now there are four supported languages for default validators:
 - English
 - German
 - Russian
+- Czech
 
-If you didn't find your language here, you also can specify default messages for them using `IStringProvider` (described below). Also, it would be really wonderful if you create Pull Request with your language: [sample with English language](https://github.com/Karnah/ReactiveValidation/blob/master/src/ReactiveValidation/Resources/Languages/EnglishLanguage.cs).
+If you don't find your language here, you can specify default messages for them using `IStringProvider` (described below). Also, it would be really wonderful if you create Pull Request with your language: [sample with English language](https://github.com/Karnah/ReactiveValidation/blob/master/src/ReactiveValidation/Resources/Languages/EnglishLanguage.cs).
 
 ## Set culture
 `LanguageManager` uses `CultureInfo.CurrentUICulture` as a default culture. But you can also changed it:
