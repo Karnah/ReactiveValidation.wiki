@@ -1,7 +1,7 @@
 **IMPORTANT:**
-Only versions 2.0.4-pre and upper supports Avalonia 11 (11.0.0-rc1.1 and upper).
-Versions 2.0.3 and lower fully supports Avalonia 10.
-Avalonia 11.0.0-previewX doesn't support error templates at all.
+* For `Avalonia` versions `11.0.0-rc1.1` and upper, please use `ReactiveValidation.Avalonia` `2.0.4-pre` and upper
+* For `Avalonia` version `0.10.xxx` use `ReactiveValidation.Avalonia` `2.0.3`
+* In `Avalonia` versions `11.0.0-previewX` it's impossible to use error templates from this library.
 
 ## About error templates in the library
 You can use default theme for error templates, but there are two reasons why it's better to include theme with templates from library:
