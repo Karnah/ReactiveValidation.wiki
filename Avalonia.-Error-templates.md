@@ -22,7 +22,7 @@ Just include it at `App.axaml`
 xmlns:rvThemes="clr-namespace:ReactiveValidation.Avalonia.Themes;assembly=ReactiveValidation.Avalonia"
 ...
 <Application.Styles>
-    <FluentTheme Mode="Light" />
+    <FluentTheme />
     <rvThemes:FluentTheme />
 </Application.Styles>
 
